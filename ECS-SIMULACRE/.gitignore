@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+data/
+.coverage
+node_modules/
+dist/
+.gemini/
+state/
+*.egg-info/
