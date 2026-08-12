@@ -1,0 +1,17 @@
+# prive / secrets
+.claude/
+.env
+*.pem
+*.key
+id_rsa*
+*.p12
+credentials.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
